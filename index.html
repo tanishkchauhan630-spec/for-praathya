@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Cutiee ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg,#ffd6e7,#e9c5ff,#ffc8d9);
+  font-family: 'Segoe UI',sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 0;
+  overflow-x: hidden;
+}
+
+.card {
+  position: relative;
+  z-index: 2;
+  width: 90%;
+  max-width: 480px;
+  background: rgba(255,255,255,.96);
+  border-radius: 28px;
+  padding: 32px 25px;
+  text-align: center;
+  box-shadow: 0 15px 40px #a44e7650;
+}
+
+.heart {
+  font-size: 65px;
+  animation: beat .9s infinite alternate;
+}
+
+@keyframes beat {
+  to { transform: scale(1.2); }
+}
+
+h1 { color: #e75480; }
+
+p {
+  color: #71334e;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+button {
+  border: none;
+  background: #e75480;
+  color: white;
+  padding: 14px 23px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 12px 5px;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  background: #d63d70;
+}
+
+.page {
+  display: none;
+  animation: appear .8s ease;
+}
+
+.page.active { display: block; }
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sorry {
+  color: #e75480;
+  font-weight: bold;
+  font-size: 19px;
+}
+
+.love {
+  font-size: 28px;
+  font-weight: bold;
+  color: #e75480;
+  margin-top: 25px;
+}
+
+.meme {
+  background: #ffe5ef;
+  padding: 20px;
+  border-radius: 18px;
+  margin-top: 20px;
+}
+
+.meme p { font-weight: bold; }
+
+.floating-heart {
+  position: fixed;
+  bottom: -40px;
+  pointer-events: none;
+  z-index: 1;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0);
+    opacity: 0;
+  }
+  15% { opacity: 1; }
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+
+<div class="heart">💗</div>
+
+<h1>Hey Mochiii 🥺</h1>
+
+<p>
+I have something to tell you...
+<br>
+And I really want you to read it.
+<br><br>
+So please, just one little chance? ❤️
+</p>
+
+<button onclick="nextPage(2)">
+Please forgive me, will you? 🥺
+</button>
+
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+
+<div class="heart">💌</div>
+
+<h1>Hey Cutiee ❤️</h1>
+
+<p>
+I don't even know how to start, but I'm really sorry. I'm genuinely, genuinely sorry for whatever I did today. I never wanted to make you feel ignored or make you think that I didn't want to talk to you. I know my behaviour made you feel bad, and trust me, that was never my intention. I'm really sorry. I really wish I could go back and behave differently because I never wanted you to feel that way. And knowing that you made those little letters and hearts for me but ended up keeping them away and tearing them honestly makes me wish I had seen them. I would've loved every single thing you made for me, every little letter, every little heart, everything. It would've meant so much to me simply because it was from you.
+</p>
+
+<p class="sorry">
+I'm really sorryyy. ❤️
+</p>
+
+<p>
+And Behh, I'm really sorry yaar, whatever maine kiya. Please, please mujhe maaf kar de. Mera bilkul bhi intention nahi tha tujhe sad karne ka. I don't want you to ever feel ki I'm ignoring you or that I don't want to talk to you. I never want you to feel distant from me. I always want you to know that you matter to me, and tere little efforts mean so much. Kabhi kabhi I might not express things properly, but that doesn't mean I don't care. Please don't think ki tere efforts mere liye matter nahi karte. They really do, more than you know.
+</p>
+
+<p class="sorry">
+I'm really really sorry. Pleaseee maaf kar de naaa. 🥺
+</p>
+
+<p>
+I don't want you to feel that you have to hide the things you make for me or keep your feelings to yourself. I would've been so happy to receive those letters. And please, next time don't tear them, okay? I want to see all those little things you make. I always love you, and I never want you to question that because of one bad day. I don't want to be distant from you, and I don't want you to feel that you are unappreciated. You mean a lot to me. I'm really sorry for making you sad today.
+</p>
+
+<p class="sorry">
+SORRYYYYY CUTIEEE. ❤️
+</p>
+
+<div class="love">
+I LOVE YOU SO MUCHHH ❤️
+</div>
+
+<p>
+MWUAHH CUTIEEE 🥹💗
+<br>
+Always remember that, okay? 🥹
+</p>
+
+<button onclick="nextPage(1)">← Back</button>
+<button onclick="nextPage(3)">One last thing... 😂</button>
+
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+
+<div class="heart">😂💗</div>
+
+<h1>One last thing, Cutiee...</h1>
+
+<div class="meme">
+
+<h2>MY BRAIN:</h2>
+<p>
+Be sweet. Be caring. Don't make her sad.
+</p>
+
+<div style="font-size:55px">🧠</div>
+
+<h2>ME:</h2>
+<p>
+Accidentally becomes the reason she's sad 😭
+</p>
+
+<div style="font-size:75px">🤡</div>
+
+<h2>HER:</h2>
+<p>
+Seriously??? 😭
+</p>
+
+<div style="font-size:55px">💀</div>
+
+</div>
+
+<h2 style="color:#e75480">
+I LOVE YOUUU ❤️
+</h2>
+
+<p>
+MWUAHH CUTIEEE 🥹💗
+</p>
+
+<button onclick="nextPage(2)">
+Read my letter again 💌
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function nextPage(number) {
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.remove("active");
+  });
+
+  document.getElementById("page" + number).classList.add("active");
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "floating-heart";
+
+  const hearts = ["❤️","💗","💕","💖","💘","🩷","💓"];
+
+  heart.innerHTML =
+    hearts[Math.floor(Math.random() * hearts.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 25) + "px";
+  heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 8000);
+}
+
+setInterval(createHeart, 350);
+
+</script>
+
+</body>
+</html>
